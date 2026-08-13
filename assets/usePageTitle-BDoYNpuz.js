@@ -1,0 +1,1 @@
+import{a as e,s as t,t as n}from"./appConfig-CozfXShi.js";var r=t(e(),1);function i(e){(0,r.useEffect)(()=>{document.title=e?`${e} | ${n.name}`:n.name},[e])}export{i as t};
